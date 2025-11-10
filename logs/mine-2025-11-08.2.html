@@ -1,0 +1,283 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>Logback Log Messages</title>
+<style  type="text/css">
+table { margin-left: 2em; margin-right: 2em; border-left: 2px solid #AAA; }
+TR.even { background: #FFFFFF; }
+TR.odd { background: #EAEAEA; }
+TR.warn TD.Level, TR.error TD.Level, TR.fatal TD.Level {font-weight: bold; color: #FF4040 }
+TD { padding-right: 1ex; padding-left: 1ex; border-right: 2px solid #AAA; }
+TD.Time, TD.Date { text-align: right; font-family: courier, monospace; font-size: smaller; }
+TD.Thread { text-align: left; }
+TD.Level { text-align: right; }
+TD.Logger { text-align: left; }
+TR.header { background: #596ED5; color: #FFF; font-weight: bold; font-size: larger; }
+TD.Exception { background: #A2AEE8; font-family: courier, monospace;}
+</style>
+
+  </head>
+<body>
+<hr/>
+<p>Log session start time Sat Nov 08 08:59:17 IST 2025</p><p></p>
+
+<table cellspacing="0">
+<tr class="header">
+<td class="Date">Date</td>
+<td class="Thread">Thread</td>
+<td class="Level">Level</td>
+<td class="Logger">Logger</td>
+<td class="MDC">MDC</td>
+<td class="Message">Message</td>
+</tr>
+
+
+<tr class="info odd">
+<td class="Date">2025-11-08 08:59:17,203</td>
+<td class="Thread">http-nio-8080-exec-2</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">➡ Before: User com.example.demo.service.UserService.createUser(User)</td>
+</tr>
+
+<tr class="info even">
+<td class="Date">2025-11-08 08:59:17,377</td>
+<td class="Thread">http-nio-8080-exec-2</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">➡ Before: boolean com.example.demo.repository.UserRepository.existsByEmail(String)</td>
+</tr>
+
+<tr class="info odd">
+<td class="Date">2025-11-08 08:59:29,108</td>
+<td class="Thread">http-nio-8080-exec-2</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">✅ Returned from boolean com.example.demo.repository.UserRepository.existsByEmail(String) with value: false</td>
+</tr>
+
+<tr class="info even">
+<td class="Date">2025-11-08 08:59:29,131</td>
+<td class="Thread">http-nio-8080-exec-2</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">⬅ After: boolean com.example.demo.repository.UserRepository.existsByEmail(String)</td>
+</tr>
+
+<tr class="info odd">
+<td class="Date">2025-11-08 08:59:29,273</td>
+<td class="Thread">http-nio-8080-exec-2</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">➡ Before: Object org.springframework.data.repository.CrudRepository.save(Object)</td>
+</tr>
+
+<tr class="info even">
+<td class="Date">2025-11-08 08:59:31,661</td>
+<td class="Thread">http-nio-8080-exec-2</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">✅ Returned from Object org.springframework.data.repository.CrudRepository.save(Object) with value: User{id=&#39;690eb919f56edb302426851b&#39;, firstName=&#39;Indra Narayan&#39;, lastName=&#39;indra&#39;, email=&#39;indra@example.com&#39;, phone=&#39;+1244567890&#39;}</td>
+</tr>
+
+<tr class="info odd">
+<td class="Date">2025-11-08 08:59:31,672</td>
+<td class="Thread">http-nio-8080-exec-2</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">⬅ After: Object org.springframework.data.repository.CrudRepository.save(Object)</td>
+</tr>
+
+<tr class="info even">
+<td class="Date">2025-11-08 08:59:31,695</td>
+<td class="Thread">http-nio-8080-exec-2</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">✅ Returned from User com.example.demo.service.UserService.createUser(User) with value: User{id=&#39;690eb919f56edb302426851b&#39;, firstName=&#39;Indra Narayan&#39;, lastName=&#39;indra&#39;, email=&#39;indra@example.com&#39;, phone=&#39;+1244567890&#39;}</td>
+</tr>
+
+<tr class="info odd">
+<td class="Date">2025-11-08 08:59:31,841</td>
+<td class="Thread">http-nio-8080-exec-2</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">⬅ After: User com.example.demo.service.UserService.createUser(User)</td>
+</tr>
+
+<tr class="info even">
+<td class="Date">2025-11-08 08:59:32,171</td>
+<td class="Thread">http-nio-8080-exec-2</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">✅ Returned from CreateUserResponse com.example.demo.soap.endpoint.UserEndpoint.createUser(CreateUserRequest) with value: com.example.demo.soap.model.CreateUserResponse@1c903a79</td>
+</tr>
+
+<tr class="info odd">
+<td class="Date">2025-11-08 08:59:32,204</td>
+<td class="Thread">http-nio-8080-exec-2</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">⬅ After: CreateUserResponse com.example.demo.soap.endpoint.UserEndpoint.createUser(CreateUserRequest)</td>
+</tr>
+
+<tr class="debug even">
+<td class="Date">2025-11-08 08:59:32,241</td>
+<td class="Thread">http-nio-8080-exec-2</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.server.endpoint.adapter.method.jaxb.XmlRootElementPayloadMethodProcessor</td>
+<td class="MDC"></td>
+<td class="Message">Marshalling [com.example.demo.soap.model.CreateUserResponse@1c903a79] to response payload</td>
+</tr>
+
+<tr class="debug odd">
+<td class="Date">2025-11-08 08:59:32,478</td>
+<td class="Thread">http-nio-8080-exec-2</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.server.MessageTracing.sent</td>
+<td class="MDC"></td>
+<td class="Message">Sent response [SaajSoapMessage {http://example.com/demo/soap}createUserResponse] for request [SaajSoapMessage {http://example.com/demo/soap}createUserRequest]</td>
+</tr>
+
+<tr class="debug even">
+<td class="Date">2025-11-08 08:59:32,853</td>
+<td class="Thread">http-nio-8080-exec-2</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.transport.http.MessageDispatcherServlet</td>
+<td class="MDC"></td>
+<td class="Message">Completed 200 OK</td>
+</tr>
+
+<tr class="info odd">
+<td class="Date">2025-11-08 09:02:20,877</td>
+<td class="Thread">cluster-ClusterId{value=&#39;690eb8c6f56edb302426851a&#39;, description=&#39;null&#39;}-cluster0-shard-00-00.otls6.mongodb.net:27017</td>
+<td class="Level">INFO</td>
+<td class="Logger">org.mongodb.driver.cluster</td>
+<td class="MDC"></td>
+<td class="Message">Exception in monitor thread while connecting to server cluster0-shard-00-00.otls6.mongodb.net:27017</td>
+</tr>
+<tr><td class="Exception" colspan="6">com.mongodb.MongoSocketReadTimeoutException: Timeout while receiving message
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.InternalStreamConnection.createReadTimeoutException(InternalStreamConnection.java:819)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.InternalStreamConnection.translateReadException(InternalStreamConnection.java:807)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.InternalStreamConnection.receiveResponseBuffers(InternalStreamConnection.java:857)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.InternalStreamConnection.receiveCommandMessageResponse(InternalStreamConnection.java:517)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.InternalStreamConnection.receive(InternalStreamConnection.java:469)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.DefaultServerMonitor$ServerMonitor.lookupServerDescription(DefaultServerMonitor.java:249)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.DefaultServerMonitor$ServerMonitor.run(DefaultServerMonitor.java:176)
+<br />Caused by: java.net.SocketTimeoutException: Read timed out
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:278)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:304)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:346)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:796)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/java.net.Socket$SocketInputStream.read(Socket.java:1099)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:489)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:483)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.security.ssl.SSLSocketInputRecord.bytesInCompletePacket(SSLSocketInputRecord.java:70)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.security.ssl.SSLSocketImpl.readApplicationRecord(SSLSocketImpl.java:1461)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:1066)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.SocketStream.read(SocketStream.java:182)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.InternalStreamConnection.receiveResponseBuffers(InternalStreamConnection.java:824)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;	... 4 common frames omitted
+</td></tr>
+<tr class="info even">
+<td class="Date">2025-11-08 09:02:31,604</td>
+<td class="Thread">cluster-ClusterId{value=&#39;690eb8c6f56edb302426851a&#39;, description=&#39;null&#39;}-cluster0-shard-00-00.otls6.mongodb.net:27017</td>
+<td class="Level">INFO</td>
+<td class="Logger">org.mongodb.driver.cluster</td>
+<td class="MDC"></td>
+<td class="Message">Exception in monitor thread while connecting to server cluster0-shard-00-00.otls6.mongodb.net:27017</td>
+</tr>
+<tr><td class="Exception" colspan="6">com.mongodb.MongoSocketWriteException: Exception sending message
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.InternalStreamConnection.throwTranslatedWriteException(InternalStreamConnection.java:785)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.InternalStreamConnection.sendMessage(InternalStreamConnection.java:670)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.InternalStreamConnection.trySendMessage(InternalStreamConnection.java:507)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.InternalStreamConnection.sendCommandMessage(InternalStreamConnection.java:482)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.InternalStreamConnection.sendAndReceiveInternal(InternalStreamConnection.java:440)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.InternalStreamConnection.lambda$sendAndReceive$0(InternalStreamConnection.java:375)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.InternalStreamConnection.sendAndReceive(InternalStreamConnection.java:378)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.CommandHelper.sendAndReceive(CommandHelper.java:100)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.CommandHelper.executeCommand(CommandHelper.java:49)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.InternalStreamConnectionInitializer.initializeConnectionDescription(InternalStreamConnectionInitializer.java:144)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.InternalStreamConnectionInitializer.startHandshake(InternalStreamConnectionInitializer.java:79)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.InternalStreamConnection.open(InternalStreamConnection.java:235)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.DefaultServerMonitor$ServerMonitor.lookupServerDescription(DefaultServerMonitor.java:219)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.DefaultServerMonitor$ServerMonitor.run(DefaultServerMonitor.java:176)
+<br />Caused by: java.net.SocketTimeoutException: Read timed out
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:278)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:304)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:346)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:796)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/java.net.Socket$SocketInputStream.read(Socket.java:1099)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:489)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:483)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.security.ssl.SSLSocketInputRecord.decode(SSLSocketInputRecord.java:160)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.security.ssl.SSLTransport.decode(SSLTransport.java:111)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1506)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.security.ssl.SSLSocketImpl.readHandshakeRecord(SSLSocketImpl.java:1421)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.security.ssl.SSLSocketImpl.startHandshake(SSLSocketImpl.java:455)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.security.ssl.SSLSocketImpl.ensureNegotiated(SSLSocketImpl.java:922)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.security.ssl.SSLSocketImpl$AppOutputStream.write(SSLSocketImpl.java:1291)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.SocketStream.write(SocketStream.java:165)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.InternalStreamConnection.sendMessage(InternalStreamConnection.java:667)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;	... 12 common frames omitted
+</td></tr>
+<tr class="info odd">
+<td class="Date">2025-11-08 09:02:41,714</td>
+<td class="Thread">cluster-ClusterId{value=&#39;690eb8c6f56edb302426851a&#39;, description=&#39;null&#39;}-cluster0-shard-00-01.otls6.mongodb.net:27017</td>
+<td class="Level">INFO</td>
+<td class="Logger">org.mongodb.driver.cluster</td>
+<td class="MDC"></td>
+<td class="Message">Exception in monitor thread while connecting to server cluster0-shard-00-01.otls6.mongodb.net:27017</td>
+</tr>
+<tr><td class="Exception" colspan="6">com.mongodb.MongoSocketReadTimeoutException: Timeout while receiving message
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.InternalStreamConnection.createReadTimeoutException(InternalStreamConnection.java:819)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.InternalStreamConnection.translateReadException(InternalStreamConnection.java:807)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.InternalStreamConnection.receiveResponseBuffers(InternalStreamConnection.java:857)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.InternalStreamConnection.receiveCommandMessageResponse(InternalStreamConnection.java:517)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.InternalStreamConnection.receive(InternalStreamConnection.java:469)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.DefaultServerMonitor$ServerMonitor.lookupServerDescription(DefaultServerMonitor.java:249)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.DefaultServerMonitor$ServerMonitor.run(DefaultServerMonitor.java:176)
+<br />Caused by: java.net.SocketTimeoutException: Read timed out
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:278)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:304)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:346)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:796)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/java.net.Socket$SocketInputStream.read(Socket.java:1099)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:489)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:483)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.security.ssl.SSLSocketInputRecord.bytesInCompletePacket(SSLSocketInputRecord.java:70)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.security.ssl.SSLSocketImpl.readApplicationRecord(SSLSocketImpl.java:1461)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:1066)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.SocketStream.read(SocketStream.java:182)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.InternalStreamConnection.receiveResponseBuffers(InternalStreamConnection.java:824)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;	... 4 common frames omitted
+</td></tr>
+<tr class="info even">
+<td class="Date">2025-11-08 09:03:00,762</td>
+<td class="Thread">cluster-ClusterId{value=&#39;690eb8c6f56edb302426851a&#39;, description=&#39;null&#39;}-cluster0-shard-00-00.otls6.mongodb.net:27017</td>
+<td class="Level">INFO</td>
+<td class="Logger">org.mongodb.driver.cluster</td>
+<td class="MDC"></td>
+<td class="Message">Monitor thread successfully connected to server with description ServerDescription{address=cluster0-shard-00-00.otls6.mongodb.net:27017, type=REPLICA_SET_SECONDARY, cryptd=false, state=CONNECTED, ok=true, minWireVersion=0, maxWireVersion=25, maxDocumentSize=16777216, logicalSessionTimeoutMinutes=30, roundTripTimeNanos=10670071600, minRoundTripTimeNanos=0, setName=&#39;atlas-znp2d4-shard-0&#39;, canonicalAddress=cluster0-shard-00-00.otls6.mongodb.net:27017, hosts=[cluster0-shard-00-01.otls6.mongodb.net:27017, cluster0-shard-00-02.otls6.mongodb.net:27017, cluster0-shard-00-00.otls6.mongodb.net:27017], passives=[], arbiters=[], primary=&#39;cluster0-shard-00-02.otls6.mongodb.net:27017&#39;, tagSet=TagSet{[Tag{name=&#39;availabilityZone&#39;, value=&#39;aps1-az1&#39;}, Tag{name=&#39;diskState&#39;, value=&#39;READY&#39;}, Tag{name=&#39;nodeType&#39;, value=&#39;ELECTABLE&#39;}, Tag{name=&#39;provider&#39;, value=&#39;AWS&#39;}, Tag{name=&#39;region&#39;, value=&#39;AP_SOUTH_1&#39;}, Tag{name=&#39;workloadType&#39;, value=&#39;OPERATIONAL&#39;}]}, electionId=null, setVersion=325, topologyVersion=TopologyVersion{processId=690a6cb5abfbe722471ad6b7, counter=4}, lastWriteDate=Sat Nov 08 09:03:00 IST 2025, lastUpdateTimeNanos=6471298231643000}</td>
+</tr>
+
+<tr class="info odd">
+<td class="Date">2025-11-08 09:03:01,012</td>
+<td class="Thread">cluster-ClusterId{value=&#39;690eb8c6f56edb302426851a&#39;, description=&#39;null&#39;}-cluster0-shard-00-01.otls6.mongodb.net:27017</td>
+<td class="Level">INFO</td>
+<td class="Logger">org.mongodb.driver.cluster</td>
+<td class="MDC"></td>
+<td class="Message">Monitor thread successfully connected to server with description ServerDescription{address=cluster0-shard-00-01.otls6.mongodb.net:27017, type=REPLICA_SET_SECONDARY, cryptd=false, state=CONNECTED, ok=true, minWireVersion=0, maxWireVersion=25, maxDocumentSize=16777216, logicalSessionTimeoutMinutes=30, roundTripTimeNanos=10048966700, minRoundTripTimeNanos=0, setName=&#39;atlas-znp2d4-shard-0&#39;, canonicalAddress=cluster0-shard-00-01.otls6.mongodb.net:27017, hosts=[cluster0-shard-00-01.otls6.mongodb.net:27017, cluster0-shard-00-02.otls6.mongodb.net:27017, cluster0-shard-00-00.otls6.mongodb.net:27017], passives=[], arbiters=[], primary=&#39;cluster0-shard-00-02.otls6.mongodb.net:27017&#39;, tagSet=TagSet{[Tag{name=&#39;availabilityZone&#39;, value=&#39;aps1-az3&#39;}, Tag{name=&#39;diskState&#39;, value=&#39;READY&#39;}, Tag{name=&#39;nodeType&#39;, value=&#39;ELECTABLE&#39;}, Tag{name=&#39;provider&#39;, value=&#39;AWS&#39;}, Tag{name=&#39;region&#39;, value=&#39;AP_SOUTH_1&#39;}, Tag{name=&#39;workloadType&#39;, value=&#39;OPERATIONAL&#39;}]}, electionId=null, setVersion=325, topologyVersion=TopologyVersion{processId=690a75a6712fce2875d19549, counter=3}, lastWriteDate=Sat Nov 08 09:03:01 IST 2025, lastUpdateTimeNanos=6471298488620400}</td>
+</tr>
+</table>
+</body></html>

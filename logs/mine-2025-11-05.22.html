@@ -1,0 +1,267 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>Logback Log Messages</title>
+<style  type="text/css">
+table { margin-left: 2em; margin-right: 2em; border-left: 2px solid #AAA; }
+TR.even { background: #FFFFFF; }
+TR.odd { background: #EAEAEA; }
+TR.warn TD.Level, TR.error TD.Level, TR.fatal TD.Level {font-weight: bold; color: #FF4040 }
+TD { padding-right: 1ex; padding-left: 1ex; border-right: 2px solid #AAA; }
+TD.Time, TD.Date { text-align: right; font-family: courier, monospace; font-size: smaller; }
+TD.Thread { text-align: left; }
+TD.Level { text-align: right; }
+TD.Logger { text-align: left; }
+TR.header { background: #596ED5; color: #FFF; font-weight: bold; font-size: larger; }
+TD.Exception { background: #A2AEE8; font-family: courier, monospace;}
+</style>
+
+  </head>
+<body>
+<hr/>
+<p>Log session start time Wed Nov 05 16:00:28 IST 2025</p><p></p>
+
+<table cellspacing="0">
+<tr class="header">
+<td class="Date">Date</td>
+<td class="Thread">Thread</td>
+<td class="Level">Level</td>
+<td class="Logger">Logger</td>
+<td class="MDC">MDC</td>
+<td class="Message">Message</td>
+</tr>
+
+
+<tr class="info even">
+<td class="Date">2025-11-05 16:00:28,591</td>
+<td class="Thread">cluster-ClusterId{value=&#39;690b26627778a7971f7d8861&#39;, description=&#39;null&#39;}-cluster0-shard-00-02.otls6.mongodb.net:27017</td>
+<td class="Level">INFO</td>
+<td class="Logger">org.mongodb.driver.cluster</td>
+<td class="MDC"></td>
+<td class="Message">Monitor thread successfully connected to server with description ServerDescription{address=cluster0-shard-00-02.otls6.mongodb.net:27017, type=REPLICA_SET_PRIMARY, cryptd=false, state=CONNECTED, ok=true, minWireVersion=0, maxWireVersion=25, maxDocumentSize=16777216, logicalSessionTimeoutMinutes=30, roundTripTimeNanos=1684558600, minRoundTripTimeNanos=0, setName=&#39;atlas-znp2d4-shard-0&#39;, canonicalAddress=cluster0-shard-00-02.otls6.mongodb.net:27017, hosts=[cluster0-shard-00-01.otls6.mongodb.net:27017, cluster0-shard-00-02.otls6.mongodb.net:27017, cluster0-shard-00-00.otls6.mongodb.net:27017], passives=[], arbiters=[], primary=&#39;cluster0-shard-00-02.otls6.mongodb.net:27017&#39;, tagSet=TagSet{[Tag{name=&#39;availabilityZone&#39;, value=&#39;aps1-az2&#39;}, Tag{name=&#39;diskState&#39;, value=&#39;READY&#39;}, Tag{name=&#39;nodeType&#39;, value=&#39;ELECTABLE&#39;}, Tag{name=&#39;provider&#39;, value=&#39;AWS&#39;}, Tag{name=&#39;region&#39;, value=&#39;AP_SOUTH_1&#39;}, Tag{name=&#39;workloadType&#39;, value=&#39;OPERATIONAL&#39;}]}, electionId=7fffffff000000000000011f, setVersion=325, topologyVersion=TopologyVersion{processId=690a6fa1590c2742018a3d85, counter=6}, lastWriteDate=Wed Nov 05 16:00:28 IST 2025, lastUpdateTimeNanos=6237133834935500}</td>
+</tr>
+
+<tr class="info odd">
+<td class="Date">2025-11-05 16:00:28,606</td>
+<td class="Thread">cluster-ClusterId{value=&#39;690b26627778a7971f7d8861&#39;, description=&#39;null&#39;}-cluster0-shard-00-02.otls6.mongodb.net:27017</td>
+<td class="Level">INFO</td>
+<td class="Logger">org.mongodb.driver.cluster</td>
+<td class="MDC"></td>
+<td class="Message">Discovered replica set primary cluster0-shard-00-02.otls6.mongodb.net:27017 with max election id 7fffffff000000000000011f and max set version 325</td>
+</tr>
+
+<tr class="debug even">
+<td class="Date">2025-11-05 16:00:38,180</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.transport.http.WebServiceMessageReceiverHandlerAdapter</td>
+<td class="MDC"></td>
+<td class="Message">Accepting incoming [org.springframework.ws.transport.http.HttpServletConnection@673495ba] at [http://localhost:8080/ws]</td>
+</tr>
+
+<tr class="debug odd">
+<td class="Date">2025-11-05 16:00:38,267</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.server.MessageTracing.received</td>
+<td class="MDC"></td>
+<td class="Message">Received request [SaajSoapMessage {http://example.com/demo/soap}getAllUsersRequest]</td>
+</tr>
+
+<tr class="debug even">
+<td class="Date">2025-11-05 16:00:38,272</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.server.endpoint.mapping.PayloadRootAnnotationMethodEndpointMapping</td>
+<td class="MDC"></td>
+<td class="Message">Looking up endpoint for [{http://example.com/demo/soap}getAllUsersRequest]</td>
+</tr>
+
+<tr class="debug odd">
+<td class="Date">2025-11-05 16:00:38,278</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.soap.server.SoapMessageDispatcher</td>
+<td class="MDC"></td>
+<td class="Message">Endpoint mapping [org.springframework.ws.server.endpoint.mapping.PayloadRootAnnotationMethodEndpointMapping@6509009f] maps request to endpoint [public com.example.demo.soap.model.GetAllUsersResponse com.example.demo.soap.endpoint.UserEndpoint.getAllUsers(com.example.demo.soap.model.GetAllUsersRequest)]</td>
+</tr>
+
+<tr class="debug even">
+<td class="Date">2025-11-05 16:00:38,279</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.soap.server.SoapMessageDispatcher</td>
+<td class="MDC"></td>
+<td class="Message">Testing endpoint adapter [org.springframework.ws.server.endpoint.adapter.DefaultMethodEndpointAdapter@7baaaadb]</td>
+</tr>
+
+<tr class="debug odd">
+<td class="Date">2025-11-05 16:00:38,341</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.server.endpoint.adapter.method.jaxb.XmlRootElementPayloadMethodProcessor</td>
+<td class="MDC"></td>
+<td class="Message">Unmarshalled payload request to [com.example.demo.soap.model.GetAllUsersRequest@5f77c910]</td>
+</tr>
+
+<tr class="info even">
+<td class="Date">2025-11-05 16:00:38,389</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">➡ Before: GetAllUsersResponse com.example.demo.soap.endpoint.UserEndpoint.getAllUsers(GetAllUsersRequest)</td>
+</tr>
+
+<tr class="info odd">
+<td class="Date">2025-11-05 16:00:38,401</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">➡ Before: List com.example.demo.service.UserService.getAllUsers()</td>
+</tr>
+
+<tr class="info even">
+<td class="Date">2025-11-05 16:00:38,557</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">➡ Before: List org.springframework.data.repository.ListCrudRepository.findAll()</td>
+</tr>
+
+<tr class="info odd">
+<td class="Date">2025-11-05 16:00:47,900</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">✅ Returned from List org.springframework.data.repository.ListCrudRepository.findAll() with value: [User{id=&#39;69062be4164ec467a66480dd&#39;, firstName=&#39;John&#39;, lastName=&#39;Doe&#39;, email=&#39;john.doe@example.com&#39;, phone=&#39;+1234567890&#39;}, User{id=&#39;6906307a164ec467a66480df&#39;, firstName=&#39;Vivek&#39;, lastName=&#39;Kumar&#39;, email=&#39;joed3e@example.com&#39;, phone=&#39;+1234567891&#39;}, User{id=&#39;690af9c8c94c5fb969d2bf83&#39;, firstName=&#39;Vivek&#39;, lastName=&#39;Kumar&#39;, email=&#39;vks@example.com&#39;, phone=&#39;+1244567890&#39;}, User{id=&#39;690b237f29a794a05290bb79&#39;, firstName=&#39;Vivekk&#39;, lastName=&#39;Kumar&#39;, email=&#39;vkss@example.com&#39;, phone=&#39;+1244567890&#39;}, User{id=&#39;690b2440dbae3aa0c928fe9c&#39;, firstName=&#39;Vivekk&#39;, lastName=&#39;Kumar&#39;, email=&#39;vksss@example.com&#39;, phone=&#39;+1244567890&#39;}, User{id=&#39;690b24aaf09140d70f891f2f&#39;, firstName=&#39;Vivekk&#39;, lastName=&#39;Kumar&#39;, email=&#39;vkssss@example.com&#39;, phone=&#39;+1244567890&#39;}]</td>
+</tr>
+
+<tr class="info even">
+<td class="Date">2025-11-05 16:00:47,905</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">⬅ After: List org.springframework.data.repository.ListCrudRepository.findAll()</td>
+</tr>
+
+<tr class="info odd">
+<td class="Date">2025-11-05 16:00:47,905</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">✅ Returned from List com.example.demo.service.UserService.getAllUsers() with value: [User{id=&#39;69062be4164ec467a66480dd&#39;, firstName=&#39;John&#39;, lastName=&#39;Doe&#39;, email=&#39;john.doe@example.com&#39;, phone=&#39;+1234567890&#39;}, User{id=&#39;6906307a164ec467a66480df&#39;, firstName=&#39;Vivek&#39;, lastName=&#39;Kumar&#39;, email=&#39;joed3e@example.com&#39;, phone=&#39;+1234567891&#39;}, User{id=&#39;690af9c8c94c5fb969d2bf83&#39;, firstName=&#39;Vivek&#39;, lastName=&#39;Kumar&#39;, email=&#39;vks@example.com&#39;, phone=&#39;+1244567890&#39;}, User{id=&#39;690b237f29a794a05290bb79&#39;, firstName=&#39;Vivekk&#39;, lastName=&#39;Kumar&#39;, email=&#39;vkss@example.com&#39;, phone=&#39;+1244567890&#39;}, User{id=&#39;690b2440dbae3aa0c928fe9c&#39;, firstName=&#39;Vivekk&#39;, lastName=&#39;Kumar&#39;, email=&#39;vksss@example.com&#39;, phone=&#39;+1244567890&#39;}, User{id=&#39;690b24aaf09140d70f891f2f&#39;, firstName=&#39;Vivekk&#39;, lastName=&#39;Kumar&#39;, email=&#39;vkssss@example.com&#39;, phone=&#39;+1244567890&#39;}]</td>
+</tr>
+
+<tr class="info even">
+<td class="Date">2025-11-05 16:00:47,907</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">⬅ After: List com.example.demo.service.UserService.getAllUsers()</td>
+</tr>
+
+<tr class="info odd">
+<td class="Date">2025-11-05 16:00:47,908</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">✅ Returned from GetAllUsersResponse com.example.demo.soap.endpoint.UserEndpoint.getAllUsers(GetAllUsersRequest) with value: com.example.demo.soap.model.GetAllUsersResponse@55a2f207</td>
+</tr>
+
+<tr class="info even">
+<td class="Date">2025-11-05 16:00:47,910</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">⬅ After: GetAllUsersResponse com.example.demo.soap.endpoint.UserEndpoint.getAllUsers(GetAllUsersRequest)</td>
+</tr>
+
+<tr class="debug odd">
+<td class="Date">2025-11-05 16:00:47,911</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.server.endpoint.adapter.method.jaxb.XmlRootElementPayloadMethodProcessor</td>
+<td class="MDC"></td>
+<td class="Message">Marshalling [com.example.demo.soap.model.GetAllUsersResponse@55a2f207] to response payload</td>
+</tr>
+
+<tr class="debug even">
+<td class="Date">2025-11-05 16:00:47,933</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.server.MessageTracing.sent</td>
+<td class="MDC"></td>
+<td class="Message">Sent response [SaajSoapMessage {http://example.com/demo/soap}getAllUsersResponse] for request [SaajSoapMessage {http://example.com/demo/soap}getAllUsersRequest]</td>
+</tr>
+
+<tr class="debug odd">
+<td class="Date">2025-11-05 16:00:47,996</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.transport.http.MessageDispatcherServlet</td>
+<td class="MDC"></td>
+<td class="Message">Completed 200 OK</td>
+</tr>
+
+<tr class="info even">
+<td class="Date">2025-11-05 16:09:20,965</td>
+<td class="Thread">SpringApplicationShutdownHook</td>
+<td class="Level">INFO</td>
+<td class="Logger">org.springframework.boot.web.embedded.tomcat.GracefulShutdown</td>
+<td class="MDC"></td>
+<td class="Message">Commencing graceful shutdown. Waiting for active requests to complete</td>
+</tr>
+
+<tr class="info odd">
+<td class="Date">2025-11-05 16:09:21,095</td>
+<td class="Thread">tomcat-shutdown</td>
+<td class="Level">INFO</td>
+<td class="Logger">org.springframework.boot.web.embedded.tomcat.GracefulShutdown</td>
+<td class="MDC"></td>
+<td class="Message">Graceful shutdown complete</td>
+</tr>
+</table>
+</body></html><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>Logback Log Messages</title>
+<style  type="text/css">
+table { margin-left: 2em; margin-right: 2em; border-left: 2px solid #AAA; }
+TR.even { background: #FFFFFF; }
+TR.odd { background: #EAEAEA; }
+TR.warn TD.Level, TR.error TD.Level, TR.fatal TD.Level {font-weight: bold; color: #FF4040 }
+TD { padding-right: 1ex; padding-left: 1ex; border-right: 2px solid #AAA; }
+TD.Time, TD.Date { text-align: right; font-family: courier, monospace; font-size: smaller; }
+TD.Thread { text-align: left; }
+TD.Level { text-align: right; }
+TD.Logger { text-align: left; }
+TR.header { background: #596ED5; color: #FFF; font-weight: bold; font-size: larger; }
+TD.Exception { background: #A2AEE8; font-family: courier, monospace;}
+</style>
+
+  </head>
+<body>
+<hr/>
+<p>Log session start time Thu Nov 06 07:55:33 IST 2025</p><p></p>
+
+<table cellspacing="0">
+<tr class="header">
+<td class="Date">Date</td>
+<td class="Thread">Thread</td>
+<td class="Level">Level</td>
+<td class="Logger">Logger</td>
+<td class="MDC">MDC</td>
+<td class="Message">Message</td>
+</tr>
+
+</table>
+</body></html>

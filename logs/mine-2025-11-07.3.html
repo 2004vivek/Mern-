@@ -1,0 +1,448 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>Logback Log Messages</title>
+<style  type="text/css">
+table { margin-left: 2em; margin-right: 2em; border-left: 2px solid #AAA; }
+TR.even { background: #FFFFFF; }
+TR.odd { background: #EAEAEA; }
+TR.warn TD.Level, TR.error TD.Level, TR.fatal TD.Level {font-weight: bold; color: #FF4040 }
+TD { padding-right: 1ex; padding-left: 1ex; border-right: 2px solid #AAA; }
+TD.Time, TD.Date { text-align: right; font-family: courier, monospace; font-size: smaller; }
+TD.Thread { text-align: left; }
+TD.Level { text-align: right; }
+TD.Logger { text-align: left; }
+TR.header { background: #596ED5; color: #FFF; font-weight: bold; font-size: larger; }
+TD.Exception { background: #A2AEE8; font-family: courier, monospace;}
+</style>
+
+  </head>
+<body>
+<hr/>
+<p>Log session start time Fri Nov 07 21:13:17 IST 2025</p><p></p>
+
+<table cellspacing="0">
+<tr class="header">
+<td class="Date">Date</td>
+<td class="Thread">Thread</td>
+<td class="Level">Level</td>
+<td class="Logger">Logger</td>
+<td class="MDC">MDC</td>
+<td class="Message">Message</td>
+</tr>
+
+
+<tr class="debug odd">
+<td class="Date">2025-11-07 21:13:17,607</td>
+<td class="Thread">http-nio-8080-exec-1</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.transport.http.WebServiceMessageReceiverHandlerAdapter</td>
+<td class="MDC"></td>
+<td class="Message">Accepting incoming [org.springframework.ws.transport.http.HttpServletConnection@46d0c500] at [http://localhost:8080/ws]</td>
+</tr>
+
+<tr class="debug even">
+<td class="Date">2025-11-07 21:13:17,839</td>
+<td class="Thread">http-nio-8080-exec-1</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.server.MessageTracing.received</td>
+<td class="MDC"></td>
+<td class="Message">Received request [SaajSoapMessage {http://example.com/demo/soap}createUserRequest]</td>
+</tr>
+
+<tr class="debug odd">
+<td class="Date">2025-11-07 21:13:17,875</td>
+<td class="Thread">http-nio-8080-exec-1</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.server.endpoint.mapping.PayloadRootAnnotationMethodEndpointMapping</td>
+<td class="MDC"></td>
+<td class="Message">Looking up endpoint for [{http://example.com/demo/soap}createUserRequest]</td>
+</tr>
+
+<tr class="debug even">
+<td class="Date">2025-11-07 21:13:17,883</td>
+<td class="Thread">http-nio-8080-exec-1</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.soap.server.SoapMessageDispatcher</td>
+<td class="MDC"></td>
+<td class="Message">Endpoint mapping [org.springframework.ws.server.endpoint.mapping.PayloadRootAnnotationMethodEndpointMapping@6398e516] maps request to endpoint [public com.example.demo.soap.model.CreateUserResponse com.example.demo.soap.endpoint.UserEndpoint.createUser(com.example.demo.soap.model.CreateUserRequest)]</td>
+</tr>
+
+<tr class="debug odd">
+<td class="Date">2025-11-07 21:13:17,885</td>
+<td class="Thread">http-nio-8080-exec-1</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.soap.server.SoapMessageDispatcher</td>
+<td class="MDC"></td>
+<td class="Message">Testing endpoint adapter [org.springframework.ws.server.endpoint.adapter.DefaultMethodEndpointAdapter@76f5570f]</td>
+</tr>
+
+<tr class="debug even">
+<td class="Date">2025-11-07 21:13:17,953</td>
+<td class="Thread">http-nio-8080-exec-1</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.server.endpoint.adapter.method.jaxb.XmlRootElementPayloadMethodProcessor</td>
+<td class="MDC"></td>
+<td class="Message">Unmarshalled payload request to [com.example.demo.soap.model.CreateUserRequest@696d4cfa]</td>
+</tr>
+
+<tr class="info odd">
+<td class="Date">2025-11-07 21:13:17,955</td>
+<td class="Thread">http-nio-8080-exec-1</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">➡ Before: CreateUserResponse com.example.demo.soap.endpoint.UserEndpoint.createUser(CreateUserRequest)</td>
+</tr>
+
+<tr class="info even">
+<td class="Date">2025-11-07 21:13:17,956</td>
+<td class="Thread">http-nio-8080-exec-1</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">➡ Before: User com.example.demo.service.UserService.createUser(User)</td>
+</tr>
+
+<tr class="info odd">
+<td class="Date">2025-11-07 21:13:17,961</td>
+<td class="Thread">http-nio-8080-exec-1</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">➡ Before: boolean com.example.demo.repository.UserRepository.existsByEmail(String)</td>
+</tr>
+
+<tr class="info even">
+<td class="Date">2025-11-07 21:13:24,141</td>
+<td class="Thread">http-nio-8080-exec-1</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">✅ Returned from boolean com.example.demo.repository.UserRepository.existsByEmail(String) with value: true</td>
+</tr>
+
+<tr class="info odd">
+<td class="Date">2025-11-07 21:13:24,143</td>
+<td class="Thread">http-nio-8080-exec-1</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">⬅ After: boolean com.example.demo.repository.UserRepository.existsByEmail(String)</td>
+</tr>
+
+<tr class="error even">
+<td class="Date">2025-11-07 21:13:24,157</td>
+<td class="Thread">http-nio-8080-exec-1</td>
+<td class="Level">ERROR</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">❌ Exception in User com.example.demo.service.UserService.createUser(User) with message: User with email Rajehhhsh@example.com already exists</td>
+</tr>
+
+<tr class="info odd">
+<td class="Date">2025-11-07 21:13:24,166</td>
+<td class="Thread">http-nio-8080-exec-1</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">⬅ After: User com.example.demo.service.UserService.createUser(User)</td>
+</tr>
+
+<tr class="info even">
+<td class="Date">2025-11-07 21:13:24,170</td>
+<td class="Thread">http-nio-8080-exec-1</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">✅ Returned from CreateUserResponse com.example.demo.soap.endpoint.UserEndpoint.createUser(CreateUserRequest) with value: com.example.demo.soap.model.CreateUserResponse@6e683cda</td>
+</tr>
+
+<tr class="info odd">
+<td class="Date">2025-11-07 21:13:24,188</td>
+<td class="Thread">http-nio-8080-exec-1</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">⬅ After: CreateUserResponse com.example.demo.soap.endpoint.UserEndpoint.createUser(CreateUserRequest)</td>
+</tr>
+
+<tr class="debug even">
+<td class="Date">2025-11-07 21:13:24,200</td>
+<td class="Thread">http-nio-8080-exec-1</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.server.endpoint.adapter.method.jaxb.XmlRootElementPayloadMethodProcessor</td>
+<td class="MDC"></td>
+<td class="Message">Marshalling [com.example.demo.soap.model.CreateUserResponse@6e683cda] to response payload</td>
+</tr>
+
+<tr class="debug odd">
+<td class="Date">2025-11-07 21:13:24,366</td>
+<td class="Thread">http-nio-8080-exec-1</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.server.MessageTracing.sent</td>
+<td class="MDC"></td>
+<td class="Message">Sent response [SaajSoapMessage {http://example.com/demo/soap}createUserResponse] for request [SaajSoapMessage {http://example.com/demo/soap}createUserRequest]</td>
+</tr>
+
+<tr class="debug even">
+<td class="Date">2025-11-07 21:13:24,657</td>
+<td class="Thread">http-nio-8080-exec-1</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.transport.http.MessageDispatcherServlet</td>
+<td class="MDC"></td>
+<td class="Message">Completed 200 OK</td>
+</tr>
+
+<tr class="debug odd">
+<td class="Date">2025-11-07 21:13:39,377</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.transport.http.WebServiceMessageReceiverHandlerAdapter</td>
+<td class="MDC"></td>
+<td class="Message">Accepting incoming [org.springframework.ws.transport.http.HttpServletConnection@64c71d46] at [http://localhost:8080/ws]</td>
+</tr>
+
+<tr class="debug even">
+<td class="Date">2025-11-07 21:13:39,462</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.server.MessageTracing.received</td>
+<td class="MDC"></td>
+<td class="Message">Received request [SaajSoapMessage {http://example.com/demo/soap}createUserRequest]</td>
+</tr>
+
+<tr class="debug odd">
+<td class="Date">2025-11-07 21:13:39,484</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.server.endpoint.mapping.PayloadRootAnnotationMethodEndpointMapping</td>
+<td class="MDC"></td>
+<td class="Message">Looking up endpoint for [{http://example.com/demo/soap}createUserRequest]</td>
+</tr>
+
+<tr class="debug even">
+<td class="Date">2025-11-07 21:13:39,489</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.soap.server.SoapMessageDispatcher</td>
+<td class="MDC"></td>
+<td class="Message">Endpoint mapping [org.springframework.ws.server.endpoint.mapping.PayloadRootAnnotationMethodEndpointMapping@6398e516] maps request to endpoint [public com.example.demo.soap.model.CreateUserResponse com.example.demo.soap.endpoint.UserEndpoint.createUser(com.example.demo.soap.model.CreateUserRequest)]</td>
+</tr>
+
+<tr class="debug odd">
+<td class="Date">2025-11-07 21:13:39,496</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.soap.server.SoapMessageDispatcher</td>
+<td class="MDC"></td>
+<td class="Message">Testing endpoint adapter [org.springframework.ws.server.endpoint.adapter.DefaultMethodEndpointAdapter@76f5570f]</td>
+</tr>
+
+<tr class="debug even">
+<td class="Date">2025-11-07 21:13:39,505</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.server.endpoint.adapter.method.jaxb.XmlRootElementPayloadMethodProcessor</td>
+<td class="MDC"></td>
+<td class="Message">Unmarshalled payload request to [com.example.demo.soap.model.CreateUserRequest@24e4eabd]</td>
+</tr>
+
+<tr class="info odd">
+<td class="Date">2025-11-07 21:13:39,509</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">➡ Before: CreateUserResponse com.example.demo.soap.endpoint.UserEndpoint.createUser(CreateUserRequest)</td>
+</tr>
+
+<tr class="info even">
+<td class="Date">2025-11-07 21:13:39,511</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">➡ Before: User com.example.demo.service.UserService.createUser(User)</td>
+</tr>
+
+<tr class="info odd">
+<td class="Date">2025-11-07 21:13:39,513</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">➡ Before: boolean com.example.demo.repository.UserRepository.existsByEmail(String)</td>
+</tr>
+
+<tr class="info even">
+<td class="Date">2025-11-07 21:13:40,210</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">✅ Returned from boolean com.example.demo.repository.UserRepository.existsByEmail(String) with value: false</td>
+</tr>
+
+<tr class="info odd">
+<td class="Date">2025-11-07 21:13:40,211</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">⬅ After: boolean com.example.demo.repository.UserRepository.existsByEmail(String)</td>
+</tr>
+
+<tr class="info even">
+<td class="Date">2025-11-07 21:13:40,219</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">➡ Before: Object org.springframework.data.repository.CrudRepository.save(Object)</td>
+</tr>
+
+<tr class="info odd">
+<td class="Date">2025-11-07 21:13:41,182</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">✅ Returned from Object org.springframework.data.repository.CrudRepository.save(Object) with value: User{id=&#39;690e13ac6182ace2fd07a3b3&#39;, firstName=&#39;Vivek Kumar&#39;, lastName=&#39;Sharma&#39;, email=&#39;vivekkumar@example.com&#39;, phone=&#39;+1244567890&#39;}</td>
+</tr>
+
+<tr class="info even">
+<td class="Date">2025-11-07 21:13:41,186</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">⬅ After: Object org.springframework.data.repository.CrudRepository.save(Object)</td>
+</tr>
+
+<tr class="info odd">
+<td class="Date">2025-11-07 21:13:41,187</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">✅ Returned from User com.example.demo.service.UserService.createUser(User) with value: User{id=&#39;690e13ac6182ace2fd07a3b3&#39;, firstName=&#39;Vivek Kumar&#39;, lastName=&#39;Sharma&#39;, email=&#39;vivekkumar@example.com&#39;, phone=&#39;+1244567890&#39;}</td>
+</tr>
+
+<tr class="info even">
+<td class="Date">2025-11-07 21:13:41,187</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">⬅ After: User com.example.demo.service.UserService.createUser(User)</td>
+</tr>
+
+<tr class="info odd">
+<td class="Date">2025-11-07 21:13:41,187</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">✅ Returned from CreateUserResponse com.example.demo.soap.endpoint.UserEndpoint.createUser(CreateUserRequest) with value: com.example.demo.soap.model.CreateUserResponse@56cdb4c1</td>
+</tr>
+
+<tr class="info even">
+<td class="Date">2025-11-07 21:13:41,188</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">⬅ After: CreateUserResponse com.example.demo.soap.endpoint.UserEndpoint.createUser(CreateUserRequest)</td>
+</tr>
+
+<tr class="debug odd">
+<td class="Date">2025-11-07 21:13:41,188</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.server.endpoint.adapter.method.jaxb.XmlRootElementPayloadMethodProcessor</td>
+<td class="MDC"></td>
+<td class="Message">Marshalling [com.example.demo.soap.model.CreateUserResponse@56cdb4c1] to response payload</td>
+</tr>
+
+<tr class="debug even">
+<td class="Date">2025-11-07 21:13:41,190</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.server.MessageTracing.sent</td>
+<td class="MDC"></td>
+<td class="Message">Sent response [SaajSoapMessage {http://example.com/demo/soap}createUserResponse] for request [SaajSoapMessage {http://example.com/demo/soap}createUserRequest]</td>
+</tr>
+
+<tr class="debug odd">
+<td class="Date">2025-11-07 21:13:41,194</td>
+<td class="Thread">http-nio-8080-exec-3</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.transport.http.MessageDispatcherServlet</td>
+<td class="MDC"></td>
+<td class="Message">Completed 200 OK</td>
+</tr>
+
+<tr class="info even">
+<td class="Date">2025-11-07 21:15:17,934</td>
+<td class="Thread">cluster-ClusterId{value=&#39;690e10cd6182ace2fd07a3b2&#39;, description=&#39;null&#39;}-cluster0-shard-00-02.otls6.mongodb.net:27017</td>
+<td class="Level">INFO</td>
+<td class="Logger">org.mongodb.driver.cluster</td>
+<td class="MDC"></td>
+<td class="Message">Exception in monitor thread while connecting to server cluster0-shard-00-02.otls6.mongodb.net:27017</td>
+</tr>
+<tr><td class="Exception" colspan="6">com.mongodb.MongoSocketReadTimeoutException: Timeout while receiving message
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.InternalStreamConnection.createReadTimeoutException(InternalStreamConnection.java:819)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.InternalStreamConnection.translateReadException(InternalStreamConnection.java:807)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.InternalStreamConnection.receiveResponseBuffers(InternalStreamConnection.java:857)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.InternalStreamConnection.receiveCommandMessageResponse(InternalStreamConnection.java:517)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.InternalStreamConnection.receive(InternalStreamConnection.java:469)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.DefaultServerMonitor$ServerMonitor.lookupServerDescription(DefaultServerMonitor.java:249)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.DefaultServerMonitor$ServerMonitor.run(DefaultServerMonitor.java:176)
+<br />Caused by: java.net.SocketTimeoutException: Read timed out
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:278)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:304)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:346)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:796)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/java.net.Socket$SocketInputStream.read(Socket.java:1099)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:489)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:483)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.security.ssl.SSLSocketInputRecord.bytesInCompletePacket(SSLSocketInputRecord.java:70)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.security.ssl.SSLSocketImpl.readApplicationRecord(SSLSocketImpl.java:1461)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:1066)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.SocketStream.read(SocketStream.java:182)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.InternalStreamConnection.receiveResponseBuffers(InternalStreamConnection.java:824)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;	... 4 common frames omitted
+</td></tr>
+<tr class="info odd">
+<td class="Date">2025-11-07 21:15:18,343</td>
+<td class="Thread">cluster-ClusterId{value=&#39;690e10cd6182ace2fd07a3b2&#39;, description=&#39;null&#39;}-cluster0-shard-00-01.otls6.mongodb.net:27017</td>
+<td class="Level">INFO</td>
+<td class="Logger">org.mongodb.driver.cluster</td>
+<td class="MDC"></td>
+<td class="Message">Exception in monitor thread while connecting to server cluster0-shard-00-01.otls6.mongodb.net:27017</td>
+</tr>
+<tr><td class="Exception" colspan="6">com.mongodb.MongoSocketReadTimeoutException: Timeout while receiving message
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.InternalStreamConnection.createReadTimeoutException(InternalStreamConnection.java:819)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.InternalStreamConnection.translateReadException(InternalStreamConnection.java:807)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.InternalStreamConnection.receiveResponseBuffers(InternalStreamConnection.java:857)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.InternalStreamConnection.receiveCommandMessageResponse(InternalStreamConnection.java:517)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.InternalStreamConnection.receive(InternalStreamConnection.java:469)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.DefaultServerMonitor$ServerMonitor.lookupServerDescription(DefaultServerMonitor.java:249)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.DefaultServerMonitor$ServerMonitor.run(DefaultServerMonitor.java:176)
+<br />Caused by: java.net.SocketTimeoutException: Read timed out
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.nio.ch.NioSocketImpl.timedRead(NioSocketImpl.java:278)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.nio.ch.NioSocketImpl.implRead(NioSocketImpl.java:304)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.nio.ch.NioSocketImpl.read(NioSocketImpl.java:346)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.nio.ch.NioSocketImpl$1.read(NioSocketImpl.java:796)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/java.net.Socket$SocketInputStream.read(Socket.java:1099)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:489)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.security.ssl.SSLSocketInputRecord.readHeader(SSLSocketInputRecord.java:483)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.security.ssl.SSLSocketInputRecord.bytesInCompletePacket(SSLSocketInputRecord.java:70)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.security.ssl.SSLSocketImpl.readApplicationRecord(SSLSocketImpl.java:1461)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at java.base/sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:1066)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.SocketStream.read(SocketStream.java:182)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;at com.mongodb.internal.connection.InternalStreamConnection.receiveResponseBuffers(InternalStreamConnection.java:824)
+<br />&nbsp;&nbsp;&nbsp;&nbsp;	... 4 common frames omitted
+</td></tr></table>
+</body></html>

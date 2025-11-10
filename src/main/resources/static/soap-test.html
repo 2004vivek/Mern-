@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOAP Service Tester</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+        h1 {
+            color: #333;
+        }
+        .operation {
+            margin-bottom: 30px;
+            border: 1px solid #ddd;
+            padding: 15px;
+            border-radius: 5px;
+        }
+        .operation h3 {
+            color: #555;
+            margin-top: 0;
+        }
+        textarea {
+            width: 100%;
+            height: 200px;
+            font-family: 'Courier New', monospace;
+            font-size: 12px;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            resize: vertical;
+        }
+        button {
+            background-color: #007bff;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+            margin-top: 10px;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        .response {
+            margin-top: 15px;
+            padding: 10px;
+            background-color: #f8f9fa;
+            border: 1px solid #dee2e6;
+            border-radius: 4px;
+            white-space: pre-wrap;
+            font-family: 'Courier New', monospace;
+            font-size: 12px;
+            max-height: 400px;
+            overflow-y: auto;
+        }
+        .success {
+            color: #28a745;
+        }
+        .error {
+            color: #dc3545;
+        }
+        .info {
+            color: #17a2b8;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔧 SOAP Service Tester</h1>
+        <p class="info">Test your SOAP endpoints. Make sure the server is running on http://localhost:8080</p>
+        
+        <div class="operation">
+            <h3>1. Create User</h3>
+            <textarea id="createUserRequest"><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:demo="http://example.com/demo/soap">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <demo:createUserRequest>
+         <demo:user>
+            <demo:firstName>John</demo:firstName>
+            <demo:lastName>Doe</demo:lastName>
+            <demo:email>john.doe@example.com</demo:email>
+            <demo:phone>+1234567890</demo:phone>
+         </demo:user>
+      </demo:createUserRequest>
+   </soapenv:Body>
+</soapenv:Envelope></textarea>
+            <button onclick="sendRequest('createUser')">Send Create User Request</button>
+            <div id="createUserResponse" class="response" style="display:none;"></div>
+        </div>
+
+        <div class="operation">
+            <h3>2. Get User by ID</h3>
+            <textarea id="getUserRequest"><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:demo="http://example.com/demo/soap">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <demo:getUserRequest>
+         <demo:id>USER_ID_HERE</demo:id>
+      </demo:getUserRequest>
+   </soapenv:Body>
+</soapenv:Envelope></textarea>
+            <button onclick="sendRequest('getUser')">Send Get User Request</button>
+            <div id="getUserResponse" class="response" style="display:none;"></div>
+        </div>
+
+        <div class="operation">
+            <h3>3. Get All Users</h3>
+            <textarea id="getAllUsersRequest"><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:demo="http://example.com/demo/soap">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <demo:getAllUsersRequest/>
+   </soapenv:Body>
+</soapenv:Envelope></textarea>
+            <button onclick="sendRequest('getAllUsers')">Send Get All Users Request</button>
+            <div id="getAllUsersResponse" class="response" style="display:none;"></div>
+        </div>
+
+        <div class="operation">
+            <h3>4. Update User</h3>
+            <textarea id="updateUserRequest"><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:demo="http://example.com/demo/soap">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <demo:updateUserRequest>
+         <demo:user>
+            <demo:id>USER_ID_HERE</demo:id>
+            <demo:firstName>Jane</demo:firstName>
+            <demo:lastName>Doe</demo:lastName>
+            <demo:email>jane.doe@example.com</demo:email>
+            <demo:phone>+1234567891</demo:phone>
+         </demo:user>
+      </demo:updateUserRequest>
+   </soapenv:Body>
+</soapenv:Envelope></textarea>
+            <button onclick="sendRequest('updateUser')">Send Update User Request</button>
+            <div id="updateUserResponse" class="response" style="display:none;"></div>
+        </div>
+
+        <div class="operation">
+            <h3>5. Delete User</h3>
+            <textarea id="deleteUserRequest"><soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:demo="http://example.com/demo/soap">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <demo:deleteUserRequest>
+         <demo:id>USER_ID_HERE</demo:id>
+      </demo:deleteUserRequest>
+   </soapenv:Body>
+</soapenv:Envelope></textarea>
+            <button onclick="sendRequest('deleteUser')">Send Delete User Request</button>
+            <div id="deleteUserResponse" class="response" style="display:none;"></div>
+        </div>
+    </div>
+
+    <script>
+        const endpoint = 'http://localhost:8080/ws';
+
+        async function sendRequest(operation) {
+            const requestId = operation + 'Request';
+            const responseId = operation + 'Response';
+            const requestText = document.getElementById(requestId).value;
+            const responseDiv = document.getElementById(responseId);
+
+            responseDiv.style.display = 'block';
+            responseDiv.textContent = 'Sending request...';
+            responseDiv.className = 'response';
+
+            try {
+                const response = await fetch(endpoint, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'text/xml; charset=utf-8',
+                        'SOAPAction': ''
+                    },
+                    body: requestText
+                });
+
+                const responseText = await response.text();
+                
+                if (response.ok) {
+                    responseDiv.textContent = formatXml(responseText);
+                    responseDiv.classList.add('success');
+                } else {
+                    responseDiv.textContent = 'Error: ' + response.status + '\n' + formatXml(responseText);
+                    responseDiv.classList.add('error');
+                }
+            } catch (error) {
+                responseDiv.textContent = 'Error: ' + error.message;
+                responseDiv.classList.add('error');
+            }
+        }
+
+        function formatXml(xml) {
+            const parser = new DOMParser();
+            const xmlDoc = parser.parseFromString(xml, 'text/xml');
+            const serializer = new XMLSerializer();
+            return serializer.serializeToString(xmlDoc)
+                .replace(/></g, '>\n<')
+                .replace(/</g, '  <');
+        }
+    </script>
+</body>
+</html>
+

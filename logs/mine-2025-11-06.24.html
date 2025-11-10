@@ -1,0 +1,419 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>Logback Log Messages</title>
+<style  type="text/css">
+table { margin-left: 2em; margin-right: 2em; border-left: 2px solid #AAA; }
+TR.even { background: #FFFFFF; }
+TR.odd { background: #EAEAEA; }
+TR.warn TD.Level, TR.error TD.Level, TR.fatal TD.Level {font-weight: bold; color: #FF4040 }
+TD { padding-right: 1ex; padding-left: 1ex; border-right: 2px solid #AAA; }
+TD.Time, TD.Date { text-align: right; font-family: courier, monospace; font-size: smaller; }
+TD.Thread { text-align: left; }
+TD.Level { text-align: right; }
+TD.Logger { text-align: left; }
+TR.header { background: #596ED5; color: #FFF; font-weight: bold; font-size: larger; }
+TD.Exception { background: #A2AEE8; font-family: courier, monospace;}
+</style>
+
+  </head>
+<body>
+<hr/>
+<p>Log session start time Thu Nov 06 12:54:08 IST 2025</p><p></p>
+
+<table cellspacing="0">
+<tr class="header">
+<td class="Date">Date</td>
+<td class="Thread">Thread</td>
+<td class="Level">Level</td>
+<td class="Logger">Logger</td>
+<td class="MDC">MDC</td>
+<td class="Message">Message</td>
+</tr>
+
+
+<tr class="debug even">
+<td class="Date">2025-11-06 12:54:08,090</td>
+<td class="Thread">http-nio-8080-exec-5</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.transport.http.WebServiceMessageReceiverHandlerAdapter</td>
+<td class="MDC"></td>
+<td class="Message">Accepting incoming [org.springframework.ws.transport.http.HttpServletConnection@3e6372] at [http://localhost:8080/ws]</td>
+</tr>
+
+<tr class="debug odd">
+<td class="Date">2025-11-06 12:54:08,098</td>
+<td class="Thread">http-nio-8080-exec-5</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.server.MessageTracing.received</td>
+<td class="MDC"></td>
+<td class="Message">Received request [SaajSoapMessage {http://example.com/demo/soap}deleteUserRequest]</td>
+</tr>
+
+<tr class="debug even">
+<td class="Date">2025-11-06 12:54:08,099</td>
+<td class="Thread">http-nio-8080-exec-5</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.server.endpoint.mapping.PayloadRootAnnotationMethodEndpointMapping</td>
+<td class="MDC"></td>
+<td class="Message">Looking up endpoint for [{http://example.com/demo/soap}deleteUserRequest]</td>
+</tr>
+
+<tr class="debug odd">
+<td class="Date">2025-11-06 12:54:08,099</td>
+<td class="Thread">http-nio-8080-exec-5</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.soap.server.SoapMessageDispatcher</td>
+<td class="MDC"></td>
+<td class="Message">Endpoint mapping [org.springframework.ws.server.endpoint.mapping.PayloadRootAnnotationMethodEndpointMapping@ffebd50] maps request to endpoint [public com.example.demo.soap.model.DeleteUserResponse com.example.demo.soap.endpoint.UserEndpoint.deleteUser(com.example.demo.soap.model.DeleteUserRequest)]</td>
+</tr>
+
+<tr class="debug even">
+<td class="Date">2025-11-06 12:54:08,100</td>
+<td class="Thread">http-nio-8080-exec-5</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.soap.server.SoapMessageDispatcher</td>
+<td class="MDC"></td>
+<td class="Message">Testing endpoint adapter [org.springframework.ws.server.endpoint.adapter.DefaultMethodEndpointAdapter@6f73caa2]</td>
+</tr>
+
+<tr class="debug odd">
+<td class="Date">2025-11-06 12:54:08,101</td>
+<td class="Thread">http-nio-8080-exec-5</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.server.endpoint.adapter.method.jaxb.XmlRootElementPayloadMethodProcessor</td>
+<td class="MDC"></td>
+<td class="Message">Unmarshalled payload request to [com.example.demo.soap.model.DeleteUserRequest@3ba43327]</td>
+</tr>
+
+<tr class="info even">
+<td class="Date">2025-11-06 12:54:08,103</td>
+<td class="Thread">http-nio-8080-exec-5</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">➡ Before: DeleteUserResponse com.example.demo.soap.endpoint.UserEndpoint.deleteUser(DeleteUserRequest)</td>
+</tr>
+
+<tr class="info odd">
+<td class="Date">2025-11-06 12:54:08,104</td>
+<td class="Thread">http-nio-8080-exec-5</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">➡ Before: boolean com.example.demo.service.UserService.deleteUser(String)</td>
+</tr>
+
+<tr class="info even">
+<td class="Date">2025-11-06 12:54:08,105</td>
+<td class="Thread">http-nio-8080-exec-5</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">➡ Before: boolean org.springframework.data.repository.CrudRepository.existsById(Object)</td>
+</tr>
+
+<tr class="info odd">
+<td class="Date">2025-11-06 12:54:08,208</td>
+<td class="Thread">http-nio-8080-exec-5</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">✅ Returned from boolean org.springframework.data.repository.CrudRepository.existsById(Object) with value: false</td>
+</tr>
+
+<tr class="info even">
+<td class="Date">2025-11-06 12:54:08,209</td>
+<td class="Thread">http-nio-8080-exec-5</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">⬅ After: boolean org.springframework.data.repository.CrudRepository.existsById(Object)</td>
+</tr>
+
+<tr class="error odd">
+<td class="Date">2025-11-06 12:54:08,209</td>
+<td class="Thread">http-nio-8080-exec-5</td>
+<td class="Level">ERROR</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">❌ Exception in boolean com.example.demo.service.UserService.deleteUser(String) with message: User with id 690c4cf821c64e80ce619f6a not found</td>
+</tr>
+
+<tr class="info even">
+<td class="Date">2025-11-06 12:54:08,210</td>
+<td class="Thread">http-nio-8080-exec-5</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">⬅ After: boolean com.example.demo.service.UserService.deleteUser(String)</td>
+</tr>
+
+<tr class="info odd">
+<td class="Date">2025-11-06 12:54:08,210</td>
+<td class="Thread">http-nio-8080-exec-5</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">✅ Returned from DeleteUserResponse com.example.demo.soap.endpoint.UserEndpoint.deleteUser(DeleteUserRequest) with value: com.example.demo.soap.model.DeleteUserResponse@206c0db8</td>
+</tr>
+
+<tr class="info even">
+<td class="Date">2025-11-06 12:54:08,210</td>
+<td class="Thread">http-nio-8080-exec-5</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">⬅ After: DeleteUserResponse com.example.demo.soap.endpoint.UserEndpoint.deleteUser(DeleteUserRequest)</td>
+</tr>
+
+<tr class="debug odd">
+<td class="Date">2025-11-06 12:54:08,210</td>
+<td class="Thread">http-nio-8080-exec-5</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.server.endpoint.adapter.method.jaxb.XmlRootElementPayloadMethodProcessor</td>
+<td class="MDC"></td>
+<td class="Message">Marshalling [com.example.demo.soap.model.DeleteUserResponse@206c0db8] to response payload</td>
+</tr>
+
+<tr class="debug even">
+<td class="Date">2025-11-06 12:54:08,211</td>
+<td class="Thread">http-nio-8080-exec-5</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.server.MessageTracing.sent</td>
+<td class="MDC"></td>
+<td class="Message">Sent response [SaajSoapMessage {http://example.com/demo/soap}deleteUserResponse] for request [SaajSoapMessage {http://example.com/demo/soap}deleteUserRequest]</td>
+</tr>
+
+<tr class="debug odd">
+<td class="Date">2025-11-06 12:54:08,214</td>
+<td class="Thread">http-nio-8080-exec-5</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.transport.http.MessageDispatcherServlet</td>
+<td class="MDC"></td>
+<td class="Message">Completed 200 OK</td>
+</tr>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>Logback Log Messages</title>
+<style  type="text/css">
+table { margin-left: 2em; margin-right: 2em; border-left: 2px solid #AAA; }
+TR.even { background: #FFFFFF; }
+TR.odd { background: #EAEAEA; }
+TR.warn TD.Level, TR.error TD.Level, TR.fatal TD.Level {font-weight: bold; color: #FF4040 }
+TD { padding-right: 1ex; padding-left: 1ex; border-right: 2px solid #AAA; }
+TD.Time, TD.Date { text-align: right; font-family: courier, monospace; font-size: smaller; }
+TD.Thread { text-align: left; }
+TD.Level { text-align: right; }
+TD.Logger { text-align: left; }
+TR.header { background: #596ED5; color: #FFF; font-weight: bold; font-size: larger; }
+TD.Exception { background: #A2AEE8; font-family: courier, monospace;}
+</style>
+
+  </head>
+<body>
+<hr/>
+<p>Log session start time Thu Nov 06 15:28:00 IST 2025</p><p></p>
+
+<table cellspacing="0">
+<tr class="header">
+<td class="Date">Date</td>
+<td class="Thread">Thread</td>
+<td class="Level">Level</td>
+<td class="Logger">Logger</td>
+<td class="MDC">MDC</td>
+<td class="Message">Message</td>
+</tr>
+
+
+<tr class="info even">
+<td class="Date">2025-11-06 15:28:00,983</td>
+<td class="Thread">main</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.Task1Application</td>
+<td class="MDC"></td>
+<td class="Message">Starting Task1Application using Java 21.0.1 with PID 20320 (C:\Users\vivek\Downloads\Api Assessment\demo (1)\task1_22mh1a05f3\target\classes started by vivek in C:\Users\vivek\Downloads\Api Assessment\demo (1)\task1_22mh1a05f3)</td>
+</tr>
+
+<tr class="info odd">
+<td class="Date">2025-11-06 15:28:00,993</td>
+<td class="Thread">main</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.Task1Application</td>
+<td class="MDC"></td>
+<td class="Message">No active profile set, falling back to 1 default profile: &quot;default&quot;</td>
+</tr>
+
+<tr class="info even">
+<td class="Date">2025-11-06 15:28:02,312</td>
+<td class="Thread">main</td>
+<td class="Level">INFO</td>
+<td class="Logger">org.springframework.data.repository.config.RepositoryConfigurationDelegate</td>
+<td class="MDC"></td>
+<td class="Message">Bootstrapping Spring Data MongoDB repositories in DEFAULT mode.</td>
+</tr>
+
+<tr class="info odd">
+<td class="Date">2025-11-06 15:28:02,457</td>
+<td class="Thread">main</td>
+<td class="Level">INFO</td>
+<td class="Logger">org.springframework.data.repository.config.RepositoryConfigurationDelegate</td>
+<td class="MDC"></td>
+<td class="Message">Finished Spring Data repository scanning in 123 ms. Found 1 MongoDB repository interface.</td>
+</tr>
+
+<tr class="info even">
+<td class="Date">2025-11-06 15:28:05,704</td>
+<td class="Thread">main</td>
+<td class="Level">INFO</td>
+<td class="Logger">org.springframework.boot.web.embedded.tomcat.TomcatWebServer</td>
+<td class="MDC"></td>
+<td class="Message">Tomcat initialized with port 8080 (http)</td>
+</tr>
+
+<tr class="info odd">
+<td class="Date">2025-11-06 15:28:05,750</td>
+<td class="Thread">main</td>
+<td class="Level">INFO</td>
+<td class="Logger">org.apache.coyote.http11.Http11NioProtocol</td>
+<td class="MDC"></td>
+<td class="Message">Initializing ProtocolHandler [&quot;http-nio-8080&quot;]</td>
+</tr>
+
+<tr class="info even">
+<td class="Date">2025-11-06 15:28:05,762</td>
+<td class="Thread">main</td>
+<td class="Level">INFO</td>
+<td class="Logger">org.apache.catalina.core.StandardService</td>
+<td class="MDC"></td>
+<td class="Message">Starting service [Tomcat]</td>
+</tr>
+
+<tr class="info odd">
+<td class="Date">2025-11-06 15:28:05,777</td>
+<td class="Thread">main</td>
+<td class="Level">INFO</td>
+<td class="Logger">org.apache.catalina.core.StandardEngine</td>
+<td class="MDC"></td>
+<td class="Message">Starting Servlet engine: [Apache Tomcat/10.1.48]</td>
+</tr>
+
+<tr class="info even">
+<td class="Date">2025-11-06 15:28:05,967</td>
+<td class="Thread">main</td>
+<td class="Level">INFO</td>
+<td class="Logger">org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/]</td>
+<td class="MDC"></td>
+<td class="Message">Initializing Spring embedded WebApplicationContext</td>
+</tr>
+
+<tr class="info odd">
+<td class="Date">2025-11-06 15:28:05,973</td>
+<td class="Thread">main</td>
+<td class="Level">INFO</td>
+<td class="Logger">org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext</td>
+<td class="MDC"></td>
+<td class="Message">Root WebApplicationContext: initialization completed in 4848 ms</td>
+</tr>
+
+<tr class="info even">
+<td class="Date">2025-11-06 15:28:06,111</td>
+<td class="Thread">main</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">➡ Before: ServletRegistrationBean com.example.demo.config.SoapWebServiceConfig.messageDispatcherServlet(ApplicationContext)</td>
+</tr>
+
+<tr class="info odd">
+<td class="Date">2025-11-06 15:28:06,120</td>
+<td class="Thread">main</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">✅ Returned from ServletRegistrationBean com.example.demo.config.SoapWebServiceConfig.messageDispatcherServlet(ApplicationContext) with value: messageDispatcherServlet urls=[/ws/*]</td>
+</tr>
+
+<tr class="info even">
+<td class="Date">2025-11-06 15:28:06,124</td>
+<td class="Thread">main</td>
+<td class="Level">INFO</td>
+<td class="Logger">com.example.demo.aspect.LoggingAspect</td>
+<td class="MDC"></td>
+<td class="Message">⬅ After: ServletRegistrationBean com.example.demo.config.SoapWebServiceConfig.messageDispatcherServlet(ApplicationContext)</td>
+</tr>
+
+<tr class="info odd">
+<td class="Date">2025-11-06 15:28:13,283</td>
+<td class="Thread">main</td>
+<td class="Level">INFO</td>
+<td class="Logger">org.mongodb.driver.client</td>
+<td class="MDC"></td>
+<td class="Message">MongoClient with metadata {&quot;driver&quot;: {&quot;name&quot;: &quot;mongo-java-driver|sync|spring-boot&quot;, &quot;version&quot;: &quot;5.5.2&quot;}, &quot;os&quot;: {&quot;type&quot;: &quot;Windows&quot;, &quot;name&quot;: &quot;Windows 11&quot;, &quot;architecture&quot;: &quot;amd64&quot;, &quot;version&quot;: &quot;10.0&quot;}, &quot;platform&quot;: &quot;Java/Eclipse Adoptium/21.0.1+12-LTS&quot;} created with settings MongoClientSettings{readPreference=primary, writeConcern=WriteConcern{w=majority, wTimeout=null ms, journal=null}, retryWrites=true, retryReads=true, readConcern=ReadConcern{level=null}, credential=MongoCredential{mechanism=null, userName=&#39;vks7633a&#39;, source=&#39;admin&#39;, password=&lt;hidden&gt;, mechanismProperties=&lt;hidden&gt;}, transportSettings=null, commandListeners=[], codecRegistry=ProvidersCodecRegistry{codecProviders=[ValueCodecProvider{}, BsonValueCodecProvider{}, DBRefCodecProvider{}, DBObjectCodecProvider{}, DocumentCodecProvider{}, CollectionCodecProvider{}, IterableCodecProvider{}, MapCodecProvider{}, GeoJsonCodecProvider{}, GridFSFileCodecProvider{}, Jsr310CodecProvider{}, JsonObjectCodecProvider{}, BsonCodecProvider{}, EnumCodecProvider{}, com.mongodb.client.model.mql.ExpressionCodecProvider@26e0d39c, com.mongodb.Jep395RecordCodecProvider@65eb3597, com.mongodb.KotlinCodecProvider@3c7279a5]}, loggerSettings=LoggerSettings{maxDocumentLength=1000}, clusterSettings={hosts=[127.0.0.1:27017], srvHost=cluster0.otls6.mongodb.net, srvServiceName=mongodb, mode=MULTIPLE, requiredClusterType=REPLICA_SET, requiredReplicaSetName=&#39;atlas-znp2d4-shard-0&#39;, serverSelector=&#39;null&#39;, clusterListeners=&#39;[]&#39;, serverSelectionTimeout=&#39;30000 ms&#39;, localThreshold=&#39;15 ms&#39;}, socketSettings=SocketSettings{connectTimeoutMS=10000, readTimeoutMS=0, receiveBufferSize=0, proxySettings=ProxySettings{host=null, port=null, username=null, password=null}}, heartbeatSocketSettings=SocketSettings{connectTimeoutMS=10000, readTimeoutMS=10000, receiveBufferSize=0, proxySettings=ProxySettings{host=null, port=null, username=null, password=null}}, connectionPoolSettings=ConnectionPoolSettings{maxSize=100, minSize=0, maxWaitTimeMS=120000, maxConnectionLifeTimeMS=0, maxConnectionIdleTimeMS=0, maintenanceInitialDelayMS=0, maintenanceFrequencyMS=60000, connectionPoolListeners=[], maxConnecting=2}, serverSettings=ServerSettings{heartbeatFrequencyMS=10000, minHeartbeatFrequencyMS=500, serverMonitoringMode=AUTO, serverListeners=&#39;[]&#39;, serverMonitorListeners=&#39;[]&#39;}, sslSettings=SslSettings{enabled=true, invalidHostNameAllowed=false, context=null}, applicationName=&#39;null&#39;, compressorList=[], uuidRepresentation=JAVA_LEGACY, serverApi=null, autoEncryptionSettings=null, dnsClient=null, inetAddressResolver=null, contextProvider=null, timeoutMS=null}</td>
+</tr>
+
+<tr class="debug even">
+<td class="Date">2025-11-06 15:28:14,074</td>
+<td class="Thread">main</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.server.endpoint.mapping.PayloadRootAnnotationMethodEndpointMapping</td>
+<td class="MDC"></td>
+<td class="Message">Looking for endpoints in application context: org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@5829e4f4, started on Thu Nov 06 15:28:01 IST 2025</td>
+</tr>
+
+<tr class="debug odd">
+<td class="Date">2025-11-06 15:28:14,080</td>
+<td class="Thread">main</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.server.endpoint.mapping.PayloadRootAnnotationMethodEndpointMapping</td>
+<td class="MDC"></td>
+<td class="Message">Mapped [{http://example.com/demo/soap}getUserRequest] onto endpoint [public com.example.demo.soap.model.GetUserResponse com.example.demo.soap.endpoint.UserEndpoint.getUser(com.example.demo.soap.model.GetUserRequest)]</td>
+</tr>
+
+<tr class="debug even">
+<td class="Date">2025-11-06 15:28:14,082</td>
+<td class="Thread">main</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.server.endpoint.mapping.PayloadRootAnnotationMethodEndpointMapping</td>
+<td class="MDC"></td>
+<td class="Message">Mapped [{http://example.com/demo/soap}createUserRequest] onto endpoint [public com.example.demo.soap.model.CreateUserResponse com.example.demo.soap.endpoint.UserEndpoint.createUser(com.example.demo.soap.model.CreateUserRequest)]</td>
+</tr>
+
+<tr class="debug odd">
+<td class="Date">2025-11-06 15:28:14,082</td>
+<td class="Thread">main</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.server.endpoint.mapping.PayloadRootAnnotationMethodEndpointMapping</td>
+<td class="MDC"></td>
+<td class="Message">Mapped [{http://example.com/demo/soap}deleteUserRequest] onto endpoint [public com.example.demo.soap.model.DeleteUserResponse com.example.demo.soap.endpoint.UserEndpoint.deleteUser(com.example.demo.soap.model.DeleteUserRequest)]</td>
+</tr>
+
+<tr class="debug even">
+<td class="Date">2025-11-06 15:28:14,083</td>
+<td class="Thread">main</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.server.endpoint.mapping.PayloadRootAnnotationMethodEndpointMapping</td>
+<td class="MDC"></td>
+<td class="Message">Mapped [{http://example.com/demo/soap}updateUserRequest] onto endpoint [public com.example.demo.soap.model.UpdateUserResponse com.example.demo.soap.endpoint.UserEndpoint.updateUser(com.example.demo.soap.model.UpdateUserRequest)]</td>
+</tr>
+
+<tr class="debug odd">
+<td class="Date">2025-11-06 15:28:14,084</td>
+<td class="Thread">main</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.server.endpoint.mapping.PayloadRootAnnotationMethodEndpointMapping</td>
+<td class="MDC"></td>
+<td class="Message">Mapped [{http://example.com/demo/soap}getAllUsersRequest] onto endpoint [public com.example.demo.soap.model.GetAllUsersResponse com.example.demo.soap.endpoint.UserEndpoint.getAllUsers(com.example.demo.soap.model.GetAllUsersRequest)]</td>
+</tr>
+
+<tr class="debug even">
+<td class="Date">2025-11-06 15:28:14,096</td>
+<td class="Thread">main</td>
+<td class="Level">DEBUG</td>
+<td class="Logger">org.springframework.ws.soap.server.endpoint.mapping.SoapActionAnnotationMethodEndpointMapping</td>
+<td class="MDC"></td>
+<td class="Message">Looking for endpoints in application context: org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@5829e4f4, started on Thu Nov 06 15:28:01 IST 2025</td>
+</tr>
+</table>
+</body></html>
